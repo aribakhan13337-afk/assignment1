@@ -344,10 +344,12 @@ footer hr{
   gap: 20px;
   color: white;
   font-size: 15px;
+
 }
 .footer-social{
   display: flex;
   gap: 20px;
+  
 }
 
 
@@ -355,4 +357,13 @@ footer hr{
     text-align:center;
     color:#848383;
     font-size:12px;
+}
+
+.footer-social a {
+  text-decoration: none;
+  color: white;
+}
+
+.footer-social a:hover{
+  color: blue;
 }
