@@ -322,32 +322,37 @@ background-color: skyblue;
 
 /* footer */
 footer{
-    background: #111827;
-   
-    padding: 30px 100px;
-     display: flex;
-    justify-content: space-between;
-    align-items: center;
-    color: #848383;
-    font-size: 12px;
+    background:#111827;
+    padding:30px 100px;
 }
 
+.footer{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
 
+footer hr{
+    border:none;
+    border-top:1px solid #555;
+    margin:20px 0;
+}
 
 .footer-right{
-    display: flex;
-    gap: 20px;
-    
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  color: white;
+  font-size: 15px;
+}
+.footer-social{
+  display: flex;
+  gap: 20px;
 }
 
-.footer-social {
-    display: flex;
-    /* justify-content: space-between; */
-    align-items: center;
-    gap: 20px;
-   
+
+.copyright{
+    text-align:center;
+    color:#848383;
+    font-size:12px;
 }
-
-
-
-
