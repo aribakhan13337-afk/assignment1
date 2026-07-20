@@ -1,0 +1,1 @@
+Generate an FAQ section for the DevConf 2026 conference website with four relevant questions and answers about registration, attendance, session recordings, and the hackathon
