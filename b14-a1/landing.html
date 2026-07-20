@@ -50,10 +50,10 @@
     <div class="hero-color">
 
       <div class="hero-content">
-        <h1>Code.<span>Connect.</span>Create</h1>
+        <p class="hero-content-title">Code.<span>Connect.</span>Create</p>
 
-        <p>Join 4,000+ engineers, founders and builders at the premier developer conference of 2026. Three days of
-          cutting-edge talks, workshops and networking. </p>
+        <p>Join 4,000+ engineers, founders, and builders at the premier developer conference of 2026. Three days of
+          cutting-edge talks, hands-on workshops, and meaningful connections.</p>
 
         <button class="common-btn">Register Now</button>
       </div>
@@ -68,52 +68,239 @@
   <section class="speaker container">
     <div class="speaker-title">
       <h2>Meet the Speakers</h2>
-      
+
     </div>
     <div class="speaker-grid-card">
       <div class="speaker-content">
         <div class="speaker-card">
           <img src="assets/andrej.png" alt="">
           <div class="speaker-info">
-            <h3>Sarah Johnson</h3>
-            <h5>AI Engineer</h5>
-            <p>Building intelligent systems with Machine Learning
-              and Generative AI.</p>
+            <h6>AI / ML</h6>
+            <h3>Andrej Karpathy</h3>
+            <p>Pretraining team, Anthropic</p>
           </div>
         </div>
       </div>
+
       <div class="speaker-content">
         <div class="speaker-card">
           <img src="assets/demis.png" alt="">
           <div class="speaker-info">
-            <h3>Michael Chen</h3>
-            <h5>Cloud Architect</h5>
-            <p>Helping companies scale applications using cloud-native technologies.</p>
+            <h6>CLOUD & DEVOPS</h6>
+            <h3>Demis Hassabis</h3>
+            <p class="common-p-card">Co-Founder and CEO, Google DeepMind</p>
           </div>
         </div>
       </div>
+
       <div class="speaker-content">
         <div class="speaker-card">
           <img src="assets/gary.png" alt="">
           <div class="speaker-info">
-            <h3>Emily Brown</h3>
-            <h5>Frontend Developer</h5>
-            <p>Passionate about beautiful user interfaces and modern web design.</p>
+            <h6>FRONTEND</h6>
+            <h3>EGary Marcus</h3>
+            <p class="common-p-card">Staff Engineer, Vercel</p>
+
+
           </div>
         </div>
       </div>
+
       <div class="speaker-content">
         <div class="speaker-card">
           <img src="assets/mustafa.png" alt="">
           <div class="speaker-info">
-            <h3>David Wilson</h3>
-            <h5>Cyber Security Expert</h5>
-            <p>Protecting applications through modern security practices.</p>
+            <h6>SECURITY</h6>
+            <h3>Mustafa Suleyman</h3>
+            <p class="common-p-card">CEO of Microsoft AI</p>
+
           </div>
         </div>
       </div>
     </div>
   </section>
+
+
+  <!-- secure your spot -->
+  <!--didn't work as i wanted: section.secure>div*2 -->
+  <!--didn't work as i wanted: div.secure-titles>h3+h6+div.secure-card -->
+  <!-- worked: section.secure>div.secure-titles+div>div.secure-pricing-cards -->
+  <section class="secure container">
+    <div class="secure-titles">
+      <h1>Secure Your Spot</h1>
+      <h6>Early-bird pricing ends August 15, 2026.</h6>
+    </div>
+    <div class="card-container">
+      <!-- <div class="secure-pricing-cards"> -->
+      <!-- c1 -->
+      <div class="price-card common-card-style">
+
+        <h3>Standard</h3>
+
+        <h1>$399</h1>
+        <p class="style-border-price">per person</p>
+
+
+        <p>Access to all 3 conference days</p>
+
+        <p>48 curated technical talks</p>
+
+        <p>2 workshop sessions</p>
+
+        <p>Networking lunch & coffee breaks</p>
+        <p>Conference swag bag</p>
+        <p>Digital recordings (30 days)</p>
+
+        <button class="price-btn">
+          Get Standard
+        </button>
+
+      </div>
+      <!-- </div> -->
+
+      <!-- c2 -->
+      <div class="price-card card-style-blue">
+
+        <h3>PRO</h3>
+
+        <h1>$749</h1>
+        <p class="style-border-price">per person</p>
+
+
+        <p>Everything in Standard</p>
+
+        <p>Unlimited workshop access</p>
+
+        <p>Speaker meet & greet</p>
+
+        <p>VIP networking dinner</p>
+        <p>Lifetime recording access</p>
+        <p>1-on-1 mentorship (30 min)</p>
+
+        <button class="common-btn">
+          Get Pro
+        </button>
+
+      </div>
+      <!-- c3 -->
+      <div class="price-card common-card-style">
+
+        <h3>TEAM</h3>
+
+        <h1>$5,999</h1>
+        <p class="style-border-price">up to 10 people</p>
+
+
+        <p>Everything in Pro (10 seats)</p>
+
+        <p>Dedicated team lounge access</p>
+
+        <p>Private workshop booking</p>
+
+        <p>Company logo on event page</p>
+        <p>CRecruitment booth (1 day)</p>
+        <p>Priority customer support</p>
+
+        <button class="price-btn">
+          Contact Us
+        </button>
+
+      </div>
+
+    </div>
+  </section>
+
+<!--==========================
+        EVENT SCHEDULE
+===========================-->
+
+<section class="schedule">
+
+    <div class="schedule-title">
+
+        <h2>Event Schedule</h2>
+
+        <p>Three exciting days filled with inspiring talks and networking.</p>
+
+    </div>
+
+    <div class="schedule-container">
+
+        <div class="schedule-card">
+
+            <h3>Day 1</h3>
+
+            <h4>Opening Ceremony</h4>
+
+            <p>09:00 AM</p>
+
+            <hr>
+
+            <h4>AI Keynote</h4>
+
+            <p>11:00 AM</p>
+
+        </div>
+
+        <div class="schedule-card">
+
+            <h3>Day 2</h3>
+
+            <h4>Cloud Workshop</h4>
+
+            <p>10:00 AM</p>
+
+            <hr>
+
+            <h4>Frontend Panel</h4>
+
+            <p>02:00 PM</p>
+
+        </div>
+
+        <div class="schedule-card">
+
+            <h3>Day 3</h3>
+
+            <h4>Security Session</h4>
+
+            <p>10:30 AM</p>
+
+            <hr>
+
+            <h4>Closing Ceremony</h4>
+
+            <p>04:00 PM</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- footer -->
+
+<footer class="footer ">
+
+<div>
+<p>© 2026 DevConf. All rights reserved.</p>
+
+
+</div>
+<div class="footer-right">
+  <p>Privacy Policy</p>
+<p>Terms of Service</p>
+</p>
+</div>
+
+</footer>
+
+
+  <!-- footer -->
+   <!-- <footer>
+
+   </footer> -->
+
 
 </body>
 
